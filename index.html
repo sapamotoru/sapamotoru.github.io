@@ -50,5 +50,15 @@
             <br>
 
         </div>
+        <div>
+            あなたは <span id="counter">---</span>人目の訪問者です。
+        </div>
+        <script>
+            fetch('https://api.counterapi.dev/v1/my-homepage-20261211/access/up')
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('counter').textContent = data.count;
+            });
+        </script>
     </body>
 </html>
