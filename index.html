@@ -48,17 +48,22 @@
                 X
             </a>
             <br>
-
         </div>
-        <div>
-            あなたは <span id="counter">---</span>人目の訪問者です。
+        <div class="counter">
+            <nobr>
+                <table border="0" cellspacing="0" cellpadding="0">
+                    <tbody>
+                        <tr>
+                            <td>
+                                <img src="https://www.f-counter.net/ani1/68/1796995521/" border="0" style="margin:0px; padding:0px; border:0px; vertical-align:bottom">
+                            </td>
+                            <td>
+                                <img src="https://www.f-counter.net/ani2/68/1796995521/" border="0" style="margin:0px; padding:0px; border:0px; vertical-align:bottom">
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </nobr>
         </div>
-        <script>
-            fetch('https://api.counterapi.dev/v1/my-homepage-20261211/access/up')
-            .then(response => response.json())
-            .then(data => {
-                document.getElementById('counter').textContent = data.count;
-            });
-        </script>
     </body>
 </html>
