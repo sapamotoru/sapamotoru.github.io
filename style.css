@@ -1,3 +1,16 @@
+/* グリッドの表示 */
+body::after{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: 
+        linear-gradient(to right, #8844 1px, transparent 1px),
+        linear-gradient(to bottom, #8844 1px, transparent 1px);
+    background-size: 50px 50px;
+    pointer-events: none;
+    z-index: 9999;
+}
+
 .header{
     background-color: darkblue;
     height: 100px;
@@ -6,6 +19,9 @@
 }
 
 .header_char{
+    font-size: 2em;
+    font-weight: bold;
+    text-decoration: none;
     color: white;
     margin: 0;
     position: relative;

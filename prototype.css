@@ -1,0 +1,58 @@
+/* グリッドの表示 */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: 
+        linear-gradient(to right, #8844 1px, transparent 1px),
+        linear-gradient(to bottom, #8844 1px, transparent 1px);
+    background-size: 50px 50px;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.header {
+    background-color: darkblue;
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.header_char {
+    font-size: 2em;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    margin: 0;
+    position: relative;
+    left: 5%;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 700px 1fr;
+    min-height: 100vh;
+}
+
+.left {
+    background-color: lightgrey;
+}
+
+.center {
+    background-color: white;
+    color: darkcyan;
+}
+
+.right {
+    background-color: lightgray;
+}
+
+.counter{
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 0%;
+}
